@@ -33,9 +33,11 @@
  
  
  ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+ <img width="1198" height="743" alt="Screenshot 2026-12-01 123412" src="https://github.com/user-attachments/assets/c4f21cdf-91ea-4721-b29b-a302aa22c57b" />
 
  ## OUTPUT
+ <img width="1007" height="717" alt="Screenshot 2026-12-01 123746" src="https://github.com/user-attachments/assets/9ec18652-2ae9-4276-9c6b-e536cceb3fdb" />
+
  
  
  ## RESULT
